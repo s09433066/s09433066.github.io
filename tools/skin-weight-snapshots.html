@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skin Weight Snapshots - Compare and Restore Maya Skin Weights</title>
+<meta name="description" content="Snapshot Maya skin weights before you paint, compare with a heatmap of what changed, and restore only selected vertices in one undo step. US$9.">
+<link rel="canonical" href="https://s09433066.github.io/tools/skin-weight-snapshots.html">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/style.css">
+<meta name="theme-color" content="#15171c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TingRig">
+<meta property="og:title" content="Skin Weight Snapshots - Compare and Restore Maya Skin Weights">
+<meta property="og:description" content="Snapshot Maya skin weights before you paint, compare with a heatmap of what changed, and restore only selected vertices in one undo step. US$9.">
+<meta property="og:url" content="https://s09433066.github.io/tools/skin-weight-snapshots.html">
+<meta property="og:image" content="https://s09433066.github.io/img/skin-weight-snapshots-cover.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Skin Weight Snapshots - Compare and Restore Maya Skin Weights">
+<meta name="twitter:description" content="Snapshot Maya skin weights before you paint, compare with a heatmap of what changed, and restore only selected vertices in one undo step. US$9.">
+<meta name="twitter:image" content="https://s09433066.github.io/img/skin-weight-snapshots-cover.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Skin Weight Snapshots",
+  "description": "Take a snapshot of your skin weights before you paint. Later, see exactly which vertices changed, and bring back only the part you broke, in one undo step.",
+  "url": "https://s09433066.github.io/tools/skin-weight-snapshots.html",
+  "image": "https://s09433066.github.io/img/skin-weight-snapshots-cover.jpg",
+  "applicationCategory": "DesignApplication",
+  "operatingSystem": "Windows",
+  "softwareRequirements": "Autodesk Maya 2022 or newer (Python 3).",
+  "author": {
+    "@type": "Person",
+    "name": "Ting",
+    "jobTitle": "Maya Rigger",
+    "url": "https://s09433066.github.io/",
+    "sameAs": [
+      "https://tingrig.gumroad.com"
+    ]
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://tingrig.gumroad.com/l/skin-snapshots",
+    "availability": "https://schema.org/InStock",
+    "price": "9",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://s09433066.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Skin Weight Snapshots",
+      "item": "https://s09433066.github.io/tools/skin-weight-snapshots.html"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="../index.html">Ting<span>Rig</span></a>
+<nav aria-label="Main">
+<ul class="nav">
+<li><a href="../index.html">Home</a></li>
+<li><a href="../index.html#tools" aria-current="page">Tools</a></li>
+<li><a href="../services.html">Skin weight service</a></li>
+<li><a href="https://tingrig.gumroad.com" rel="noopener" target="_blank">Gumroad store</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main">
+<section class="hero">
+<div class="wrap">
+<p class="breadcrumb"><a href="../index.html">Home</a> / <a href="../index.html#tools">Tools</a> / Skin Weight Snapshots</p>
+<div class="tool-hero">
+<div>
+<h1>Skin Weight Snapshots</h1>
+<p class="lead">Take a snapshot of your skin weights before you paint. Later, see exactly which vertices changed, and bring back only the part you broke, in one undo step.</p>
+<p class="price">US$9</p>
+<div class="btns"><a class="btn btn-primary" href="https://tingrig.gumroad.com/l/skin-snapshots" rel="noopener" target="_blank">Buy on Gumroad</a></div>
+</div>
+<img src="../img/skin-weight-snapshots-cover.webp" width="1280" height="720" alt="Skin Weight Snapshots cover: snapshot, compare and restore skin weights">
+</div>
+</div>
+</section>
+<section>
+<div class="wrap two-col">
+<div class="panel">
+<h2>The problem</h2>
+<p>You spend an hour on a shoulder, then a smooth pass or a wrong flood quietly ruins the armpit. Ctrl+Z goes back too far or not far enough, the last saved scene is older than the good part of your work, and exported weight maps can only bring back the whole mesh.</p>
+</div>
+<div class="panel">
+<h2>The solution</h2>
+<p>Click <strong>Take Snapshot</strong> before a risky step. When something looks wrong, click <strong>Compare</strong>: you get the number of changed vertices, the biggest change, the joints that changed the most, and a heatmap on the mesh.</p>
+<p>Select the vertices you want back (or click <strong>Select Changed</strong>) and click <strong>Restore</strong>. Only those vertices get their snapshot weights back; everything else keeps your new work. One Ctrl+Z reverts the restore.</p>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap">
+<h2>Features</h2>
+<ul class="ticks">
+<li>Snapshots of skinCluster weights for one or many meshes at once, with name and time.</li>
+<li>Snapshots live inside the scene (saved with .ma and .mb) and can also be exported to / imported from a JSON file.</li>
+<li>Compare with the current weights: changed vertex count, largest change and where, most changed joints, joints added or removed.</li>
+<li>Temporary viewport heatmap (grey = unchanged, blue to red = small to large change). Clear Heatmap puts the mesh's previous color sets and display back.</li>
+<li>Select Changed: select every changed vertex with one click.</li>
+<li>Restore selected vertices only, or the whole mesh. Several meshes in one go. Always one undo step.</li>
+<li>Missing joints are skipped and listed by name; the remaining weights on those vertices are scaled back to 1.</li>
+<li>Clear messages when something cannot be done (for example a different vertex count), never silent wrong weights.</li>
+<li>Warns before restoring on a mesh that has ngSkinTools 2 layers.</li>
+<li>Simple UI plus a script API for pipelines. Plain Python source, no plug-in to load.</li>
+</ul>
+</div>
+</section>
+<section>
+<div class="wrap">
+<h2>Screenshots</h2>
+<div class="shots">
+<figure>
+<img src="../img/skin-weight-snapshots-ui-window.webp" width="680" height="600" alt="Skin Weight Snapshots window with a snapshot list and Compare, Select Changed and Restore buttons" loading="lazy" decoding="async">
+<figcaption>The tool window with a snapshot and a compare report.</figcaption>
+</figure>
+<figure>
+<img src="../img/skin-weight-snapshots-heatmap.webp" width="1280" height="720" alt="Viewport heatmap on a bent arm mesh showing where skin weights changed" loading="lazy" decoding="async">
+<figcaption>Heatmap of changed weights: blue to red = small to large change.</figcaption>
+</figure>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap two-col">
+<div class="panel">
+<h2>Requirements</h2>
+<ul class="ticks">
+<li>Autodesk Maya 2022 or newer (Python 3).</li>
+<li>Polygon meshes with a skinCluster. Compare and Restore need the same vertex count as the snapshot (no topology transfer in v1).</li>
+<li>ngSkinTools is not required. With ngSkinTools 2 layers on a mesh, the tool only warns; it does not edit layers.</li>
+<li>Independent third-party tool, not affiliated with Autodesk or with the author of ngSkinTools.</li>
+</ul>
+</div>
+<div class="panel">
+<h2>Tested on</h2>
+<ul class="ticks">
+<li>Maya 2022 and Maya 2025 (Windows) in automated tests, 150 of 150 checks passed on each, including restore accuracy, one-undo checks, .ma/.mb save and reopen, JSON export/import, deleted joints and heatmap clean-up.</li>
+<li>Speed in the same tests on a 19,802-vertex mesh with 21 joints: snapshot about 0.4 s, compare about 0.15 s, restoring every vertex about 2.3 s.</li>
+<li>The UI and the heatmap were tested in an interactive Maya 2022 session.</li>
+<li>Not tested: the UI in an interactive Maya 2025 session; Maya 2023/2024/2026/2027; macOS and Linux.</li>
+</ul>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap">
+<div class="buy-box">
+<p><strong>Skin Weight Snapshots</strong> &middot; US$9<br><span class="muted small">Sold and delivered through Gumroad. Full README and license included in the download.</span></p>
+<a class="btn btn-primary" href="https://tingrig.gumroad.com/l/skin-snapshots" rel="noopener" target="_blank">Buy on Gumroad</a>
+</div>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<p>&copy; <span>Ting</span>. Maya tools are sold through <a href="https://tingrig.gumroad.com" rel="noopener" target="_blank">Gumroad</a>.</p>
+<p>Maya is a trademark of Autodesk, Inc. ngSkinTools is a product of its respective author. Mixamo is a trademark of Adobe. This site and its tools are independent and not affiliated with or endorsed by Autodesk, Adobe or the author of ngSkinTools.</p>
+</div>
+</footer>
+</body>
+</html>

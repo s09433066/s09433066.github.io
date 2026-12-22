@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Per-Bone Layers for ngSkinTools 2 - Maya Script</title>
+<meta name="description" content="Turn an existing Maya skinCluster into one ngSkinTools 2 layer per joint, with original weights kept in each mask and an automatic deformation check.">
+<link rel="canonical" href="https://s09433066.github.io/tools/per-bone-layers.html">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/style.css">
+<meta name="theme-color" content="#15171c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TingRig">
+<meta property="og:title" content="Per-Bone Layers for ngSkinTools 2 - Maya Script">
+<meta property="og:description" content="Turn an existing Maya skinCluster into one ngSkinTools 2 layer per joint, with original weights kept in each mask and an automatic deformation check.">
+<meta property="og:url" content="https://s09433066.github.io/tools/per-bone-layers.html">
+<meta property="og:image" content="https://s09433066.github.io/img/per-bone-layers-cover.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Per-Bone Layers for ngSkinTools 2 - Maya Script">
+<meta name="twitter:description" content="Turn an existing Maya skinCluster into one ngSkinTools 2 layer per joint, with original weights kept in each mask and an automatic deformation check.">
+<meta name="twitter:image" content="https://s09433066.github.io/img/per-bone-layers-cover.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Per-Bone Layers for ngSkinTools 2",
+  "description": "Turn an existing skinCluster into one ngSkinTools 2 layer per joint, with the original weights kept in each layer's mask and an automatic check that the deformation is unchanged.",
+  "url": "https://s09433066.github.io/tools/per-bone-layers.html",
+  "image": "https://s09433066.github.io/img/per-bone-layers-cover.jpg",
+  "applicationCategory": "DesignApplication",
+  "operatingSystem": "Windows",
+  "softwareRequirements": "Autodesk Maya with the ngSkinTools 2 plug-in installed (not included; get it from its author).",
+  "author": {
+    "@type": "Person",
+    "name": "Ting",
+    "jobTitle": "Maya Rigger",
+    "url": "https://s09433066.github.io/",
+    "sameAs": [
+      "https://tingrig.gumroad.com"
+    ]
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://tingrig.gumroad.com/l/psfjr",
+    "availability": "https://schema.org/InStock"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://s09433066.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Per-Bone Layers for ngSkinTools 2",
+      "item": "https://s09433066.github.io/tools/per-bone-layers.html"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="../index.html">Ting<span>Rig</span></a>
+<nav aria-label="Main">
+<ul class="nav">
+<li><a href="../index.html">Home</a></li>
+<li><a href="../index.html#tools" aria-current="page">Tools</a></li>
+<li><a href="../services.html">Skin weight service</a></li>
+<li><a href="https://tingrig.gumroad.com" rel="noopener" target="_blank">Gumroad store</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main">
+<section class="hero">
+<div class="wrap">
+<p class="breadcrumb"><a href="../index.html">Home</a> / <a href="../index.html#tools">Tools</a> / Per-Bone Layers for ngSkinTools 2</p>
+<div class="tool-hero">
+<div>
+<h1>Per-Bone Layers for ngSkinTools 2</h1>
+<p class="lead">Turn an existing skinCluster into one ngSkinTools 2 layer per joint, with the original weights kept in each layer's mask and an automatic check that the deformation is unchanged.</p>
+
+<div class="btns"><a class="btn btn-primary" href="https://tingrig.gumroad.com/l/psfjr" rel="noopener" target="_blank">View on Gumroad</a></div>
+</div>
+<img src="../img/per-bone-layers-cover.webp" width="1280" height="720" alt="Per-Bone Layers cover: one ngSkinTools 2 layer per weighted joint">
+</div>
+</div>
+</section>
+<section>
+<div class="wrap two-col">
+<div class="panel">
+<h2>The problem</h2>
+<p>You have a skinned mesh with weights painted the normal way, and you want to refine it using ngSkinTools 2 layers. Setting up a layer for every joint by hand, copying each joint's weights into a mask, and making sure you did not change the deformation takes a long time and is easy to get wrong.</p>
+</div>
+<div class="panel">
+<h2>The solution</h2>
+<p>Select the mesh and run two lines of Python. The script builds a layer for each weighted joint, puts the original weights into the mask, orders the layers by skeleton hierarchy, then compares the result with your original weights and prints the error.</p>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap">
+<h2>Features</h2>
+<ul class="ticks">
+<li>One layer per joint that has real weights (zero-weight joints are skipped).</li>
+<li>Each layer sets its joint to weight 1; the joint's original skin weights are copied into the layer mask.</li>
+<li>A disabled backup layer with a full copy of the original weights is kept at the bottom.</li>
+<li>Layers are ordered by skeleton hierarchy: parents below, children above.</li>
+<li>Built-in verification: compares the blended result with the original weights and reports the maximum error. Re-check any time in the same Maya session with <code>verify()</code>.</li>
+<li>The whole operation is one undo step.</li>
+<li>Plain Python source, no UI, no compiled parts.</li>
+</ul>
+<h3>Usage</h3>
+<pre class="panel"><code>import ng_per_bone_layers
+ng_per_bone_layers.run()
+ng_per_bone_layers.verify()   # optional re-check</code></pre>
+</div>
+</section>
+<section>
+<div class="wrap">
+<h2>Screenshots</h2>
+<div class="shots">
+<figure>
+<img src="../img/per-bone-layers-layers-panel-wide.webp" width="1280" height="720" alt="ngSkinTools 2 Layers panel showing one layer per joint and the Original Weights Backup layer" loading="lazy" decoding="async">
+<figcaption>Result in the ngSkinTools 2 Layers panel, captured in Maya 2022 with ngSkinTools 2.1.6.</figcaption>
+</figure>
+<figure class="tall">
+<img src="../img/per-bone-layers-layers-panel.webp" width="480" height="820" alt="Full ngSkinTools 2 window after running Per-Bone Layers" loading="lazy" decoding="async">
+<figcaption>The full ngSkinTools 2 window after a run.</figcaption>
+</figure>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap two-col">
+<div class="panel">
+<h2>Requirements</h2>
+<ul class="ticks">
+<li>Autodesk Maya with the ngSkinTools 2 plug-in installed (not included; get it from its author).</li>
+<li>One mesh with a single smooth-bind skinCluster that has no ngSkinTools layers yet.</li>
+</ul>
+</div>
+<div class="panel">
+<h2>Tested on</h2>
+<ul class="ticks">
+<li>Maya 2022 with ngSkinTools 2.1.6: a straight joint chain (including a zero-weight joint) and a branching skeleton with up to 4 influences per vertex. Maximum weight error measured: below 0.000001.</li>
+<li>Not tested: other Maya versions and complex rigs (namespaces, locked influences, very large joint counts, duplicate joint names). Please read the README before buying if unsure.</li>
+</ul>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap">
+<div class="buy-box">
+<p><strong>Per-Bone Layers for ngSkinTools 2</strong><br><span class="muted small">Sold and delivered through Gumroad. Full README and license included in the download.</span></p>
+<a class="btn btn-primary" href="https://tingrig.gumroad.com/l/psfjr" rel="noopener" target="_blank">View on Gumroad</a>
+</div>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<p>&copy; <span>Ting</span>. Maya tools are sold through <a href="https://tingrig.gumroad.com" rel="noopener" target="_blank">Gumroad</a>.</p>
+<p>Maya is a trademark of Autodesk, Inc. ngSkinTools is a product of its respective author. Mixamo is a trademark of Adobe. This site and its tools are independent and not affiliated with or endorsed by Autodesk, Adobe or the author of ngSkinTools.</p>
+</div>
+</footer>
+</body>
+</html>

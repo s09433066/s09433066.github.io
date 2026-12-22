@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Batch Layer IO for ngSkinTools 2 - Maya Tool</title>
+<meta name="description" content="Export ngSkinTools 2 layers for a whole character to one folder, then import them in one click: name matching, auto-bind and a clear report. US$9.">
+<link rel="canonical" href="https://s09433066.github.io/tools/batch-layer-io.html">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/style.css">
+<meta name="theme-color" content="#15171c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TingRig">
+<meta property="og:title" content="Batch Layer IO for ngSkinTools 2 - Maya Tool">
+<meta property="og:description" content="Export ngSkinTools 2 layers for a whole character to one folder, then import them in one click: name matching, auto-bind and a clear report. US$9.">
+<meta property="og:url" content="https://s09433066.github.io/tools/batch-layer-io.html">
+<meta property="og:image" content="https://s09433066.github.io/img/batch-layer-io-cover.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Batch Layer IO for ngSkinTools 2 - Maya Tool">
+<meta name="twitter:description" content="Export ngSkinTools 2 layers for a whole character to one folder, then import them in one click: name matching, auto-bind and a clear report. US$9.">
+<meta name="twitter:image" content="https://s09433066.github.io/img/batch-layer-io-cover.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Batch Layer IO for ngSkinTools 2",
+  "description": "Export the ngSkinTools 2 layers of a whole character to one folder, then import the whole folder onto any scene in one click: files find their meshes by name, unskinned meshes get bound for you, and you get a clear report.",
+  "url": "https://s09433066.github.io/tools/batch-layer-io.html",
+  "image": "https://s09433066.github.io/img/batch-layer-io-cover.jpg",
+  "applicationCategory": "DesignApplication",
+  "operatingSystem": "Windows",
+  "softwareRequirements": "Autodesk Maya 2022 or newer (Python 3).",
+  "author": {
+    "@type": "Person",
+    "name": "Ting",
+    "jobTitle": "Maya Rigger",
+    "url": "https://s09433066.github.io/",
+    "sameAs": [
+      "https://tingrig.gumroad.com"
+    ]
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://tingrig.gumroad.com/l/batch-layer-io",
+    "availability": "https://schema.org/InStock",
+    "price": "9",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://s09433066.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Batch Layer IO for ngSkinTools 2",
+      "item": "https://s09433066.github.io/tools/batch-layer-io.html"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="../index.html">Ting<span>Rig</span></a>
+<nav aria-label="Main">
+<ul class="nav">
+<li><a href="../index.html">Home</a></li>
+<li><a href="../index.html#tools" aria-current="page">Tools</a></li>
+<li><a href="../services.html">Skin weight service</a></li>
+<li><a href="https://tingrig.gumroad.com" rel="noopener" target="_blank">Gumroad store</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main">
+<section class="hero">
+<div class="wrap">
+<p class="breadcrumb"><a href="../index.html">Home</a> / <a href="../index.html#tools">Tools</a> / Batch Layer IO for ngSkinTools 2</p>
+<div class="tool-hero">
+<div>
+<h1>Batch Layer IO for ngSkinTools 2</h1>
+<p class="lead">Export the ngSkinTools 2 layers of a whole character to one folder, then import the whole folder onto any scene in one click: files find their meshes by name, unskinned meshes get bound for you, and you get a clear report.</p>
+<p class="price">US$9</p>
+<div class="btns"><a class="btn btn-primary" href="https://tingrig.gumroad.com/l/batch-layer-io" rel="noopener" target="_blank">Buy on Gumroad</a></div>
+</div>
+<img src="../img/batch-layer-io-cover.webp" width="1280" height="720" alt="Batch Layer IO cover: batch export and import of ngSkinTools 2 layers">
+</div>
+</div>
+</section>
+<section>
+<div class="wrap two-col">
+<div class="panel">
+<h2>The problem</h2>
+<p>ngSkinTools 2 exports and imports layers one mesh at a time. With a character made of 20 or 30 meshes, moving skinning to an updated model means picking each file, selecting each mesh, binding the meshes that lost their skin, and hoping nothing got stacked twice or silently mismatched.</p>
+</div>
+<div class="panel">
+<h2>The solution</h2>
+<p>Select the skinned meshes and click <strong>Export Selected</strong>. Open the new scene and click <strong>Import Folder</strong>. Every file goes to the mesh with the same name, and meshes without a skinCluster are bound to the same-named joints automatically.</p>
+<p>Anything that could not be done is skipped and listed with the reason, and the whole import is a single undo step.</p>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap">
+<h2>Features</h2>
+<ul class="ticks">
+<li>Batch export: one JSON file per mesh, named after the mesh. Plain skinClusters without layers are exported too, without changing your scene.</li>
+<li>Batch import of a whole folder with automatic mesh matching by name (namespaces handled).</li>
+<li>Automatic binding of unskinned meshes to the joints listed in the file.</li>
+<li>One shared bindPose per skeleton, also with several characters in the same scene.</li>
+<li>Missing joints: the mesh is skipped and the missing joint names are listed. Nothing half-bound is left behind.</li>
+<li>Existing layers are never stacked twice: skip by default, or replace with one checkbox.</li>
+<li>Vertex mapping: Auto (vertexId when vertex counts match, closestPoint when they do not), or force closestPoint / vertexId / uvSpace.</li>
+<li>Summary report of done, skipped and failed meshes, with reasons.</li>
+<li>One mesh failing does not stop the rest. The whole import is one undo step.</li>
+<li>Simple UI plus a script API (<code>export_layers</code>, <code>import_layers</code>) for pipelines. Plain Python source.</li>
+</ul>
+</div>
+</section>
+<section>
+<div class="wrap">
+<h2>Screenshots</h2>
+<div class="shots">
+<figure>
+<img src="../img/batch-layer-io-ui-window.webp" width="460" height="230" alt="Batch Layer IO window with Export Selected, Import Folder and vertex mapping options" loading="lazy" decoding="async">
+<figcaption>The tool window: export, import and vertex mapping options.</figcaption>
+</figure>
+<figure>
+<img src="../img/batch-layer-io-import-summary.webp" width="500" height="126" alt="Batch Layer IO import summary listing imported and auto-bound meshes" loading="lazy" decoding="async">
+<figcaption>The summary after an import: done, skipped, failed and auto-bound meshes.</figcaption>
+</figure>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap two-col">
+<div class="panel">
+<h2>Requirements</h2>
+<ul class="ticks">
+<li>Autodesk Maya 2022 or newer (Python 3).</li>
+<li>The ngSkinTools 2 plug-in installed. ngSkinTools 2 is not included; get it from its author.</li>
+<li>This is an independent third-party tool, not made by, endorsed by, or affiliated with the author of ngSkinTools.</li>
+</ul>
+</div>
+<div class="panel">
+<h2>Tested on</h2>
+<ul class="ticks">
+<li>Maya 2022 and Maya 2025 (Windows) with ngSkinTools 2.1.6, in automated tests (43 of 43 checks passed on each).</li>
+<li>Test cases include two characters with different root joints, layered and plain-skin meshes, a missing joint, a different vertex count, and two characters in namespaces with identical names.</li>
+<li>The UI window was tested in an interactive Maya 2022 session.</li>
+<li>Not tested: Maya 2023/2024/2026/2027, macOS/Linux, other ngSkinTools versions.</li>
+</ul>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap">
+<div class="buy-box">
+<p><strong>Batch Layer IO for ngSkinTools 2</strong> &middot; US$9<br><span class="muted small">Sold and delivered through Gumroad. Full README and license included in the download.</span></p>
+<a class="btn btn-primary" href="https://tingrig.gumroad.com/l/batch-layer-io" rel="noopener" target="_blank">Buy on Gumroad</a>
+</div>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<p>&copy; <span>Ting</span>. Maya tools are sold through <a href="https://tingrig.gumroad.com" rel="noopener" target="_blank">Gumroad</a>.</p>
+<p>Maya is a trademark of Autodesk, Inc. ngSkinTools is a product of its respective author. Mixamo is a trademark of Adobe. This site and its tools are independent and not affiliated with or endorsed by Autodesk, Adobe or the author of ngSkinTools.</p>
+</div>
+</footer>
+</body>
+</html>

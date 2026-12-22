@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Root Motion Baker for Maya - Hips to Root, Batch FBX</title>
+<meta name="description" content="Bake hips travel and turning onto a root joint in Maya, keep the full-body pose, verify every joint on every frame. Batch FBX and Mixamo-style rigs. US$9.">
+<link rel="canonical" href="https://s09433066.github.io/tools/root-motion-baker.html">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/style.css">
+<meta name="theme-color" content="#15171c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TingRig">
+<meta property="og:title" content="Root Motion Baker for Maya - Hips to Root, Batch FBX">
+<meta property="og:description" content="Bake hips travel and turning onto a root joint in Maya, keep the full-body pose, verify every joint on every frame. Batch FBX and Mixamo-style rigs. US$9.">
+<meta property="og:url" content="https://s09433066.github.io/tools/root-motion-baker.html">
+<meta property="og:image" content="https://s09433066.github.io/img/root-motion-baker-cover.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Root Motion Baker for Maya - Hips to Root, Batch FBX">
+<meta name="twitter:description" content="Bake hips travel and turning onto a root joint in Maya, keep the full-body pose, verify every joint on every frame. Batch FBX and Mixamo-style rigs. US$9.">
+<meta name="twitter:image" content="https://s09433066.github.io/img/root-motion-baker-cover.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Root Motion Baker for Maya",
+  "description": "Move the hips travel and turning of an animation onto a root joint in one click, keep the full-body pose, and get a measured error report. Works on the open scene or on a whole folder of FBX files, including Mixamo-style skeletons without a root.",
+  "url": "https://s09433066.github.io/tools/root-motion-baker.html",
+  "image": "https://s09433066.github.io/img/root-motion-baker-cover.jpg",
+  "applicationCategory": "DesignApplication",
+  "operatingSystem": "Windows",
+  "softwareRequirements": "Autodesk Maya 2022 or newer (Python 3). Batch mode uses the FBX plug-in that ships with Maya.",
+  "author": {
+    "@type": "Person",
+    "name": "Ting",
+    "jobTitle": "Maya Rigger",
+    "url": "https://s09433066.github.io/",
+    "sameAs": [
+      "https://tingrig.gumroad.com"
+    ]
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://tingrig.gumroad.com/l/root-motion-baker",
+    "availability": "https://schema.org/InStock",
+    "price": "9",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://s09433066.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Root Motion Baker for Maya",
+      "item": "https://s09433066.github.io/tools/root-motion-baker.html"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="../index.html">Ting<span>Rig</span></a>
+<nav aria-label="Main">
+<ul class="nav">
+<li><a href="../index.html">Home</a></li>
+<li><a href="../index.html#tools" aria-current="page">Tools</a></li>
+<li><a href="../services.html">Skin weight service</a></li>
+<li><a href="https://tingrig.gumroad.com" rel="noopener" target="_blank">Gumroad store</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main">
+<section class="hero">
+<div class="wrap">
+<p class="breadcrumb"><a href="../index.html">Home</a> / <a href="../index.html#tools">Tools</a> / Root Motion Baker for Maya</p>
+<div class="tool-hero">
+<div>
+<h1>Root Motion Baker for Maya</h1>
+<p class="lead">Move the hips travel and turning of an animation onto a root joint in one click, keep the full-body pose, and get a measured error report. Works on the open scene or on a whole folder of FBX files, including Mixamo-style skeletons without a root.</p>
+<p class="price">US$9</p>
+<div class="btns"><a class="btn btn-primary" href="https://tingrig.gumroad.com/l/root-motion-baker" rel="noopener" target="_blank">Buy on Gumroad</a></div>
+</div>
+<img src="../img/root-motion-baker-cover.webp" width="1280" height="720" alt="Root Motion Baker cover: before and after baking hips motion onto the root joint">
+</div>
+</div>
+</section>
+<section>
+<div class="wrap two-col">
+<div class="panel">
+<h2>The problem</h2>
+<p>Animations from Mixamo-style downloads and many mocap sources move the character through the hips. Game engines want that motion on a root joint. Doing it by hand in Maya means building a root, re-parenting the hips, copying the ground motion frame by frame, removing it from the hips again, and fixing the turn so the character does not spin or slide.</p>
+</div>
+<div class="panel">
+<h2>The solution</h2>
+<p>Open the animation (or point the tool at a folder of FBX files) and press <strong>Bake</strong>. The tool finds the hips and the root, creates a root if there is none, moves the ground position and optionally the facing direction (yaw) onto the root, and compensates the hips so every joint stays where it was.</p>
+<p>Then it checks every joint on every frame and reports the largest difference. If that is above your tolerance, the bake is undone and you get an error instead of a broken scene.</p>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap">
+<h2>Features</h2>
+<ul class="ticks">
+<li>Root motion from the hips: ground translation always, yaw rotation optional, vertical motion optional.</li>
+<li>Turns are handled: the yaw is unrolled, so a 240 degree turn stays a 240 degree turn instead of flipping at 180.</li>
+<li>Creates a root joint when the skeleton has none (Mixamo-style files) and re-parents the hips under it, in the character's namespace.</li>
+<li>Existing roots are used as they are, including extra root children such as IK helper joints.</li>
+<li>Auto detection of the hips (<code>Hips</code>, <code>mixamorig:Hips</code>, <code>pelvis</code>, <code>Bip001_Pelvis</code>, ...), with namespaces.</li>
+<li>Y-up and Z-up scenes, with selectable world forward axis and hips forward axis.</li>
+<li>Zero start and in-place modes.</li>
+<li>Verification after every bake: world matrix of every joint vs. the original, on every frame.</li>
+<li>Batch FBX: folder in, folder out, originals never overwritten. Failed files are listed with a reason, and a JSON report is saved next to the results.</li>
+<li>One undo step. Simple window plus a script API (<code>bake_root_motion</code>, <code>batch_process</code>). Plain Python source.</li>
+</ul>
+</div>
+</section>
+<section>
+<div class="wrap">
+<h2>Screenshots</h2>
+<div class="shots">
+<figure>
+<img src="../img/root-motion-baker-before-after.webp" width="1280" height="720" alt="Before and after: the root stays at the origin before the bake and follows the hips after" loading="lazy" decoding="async">
+<figcaption>Before: the root stays at the origin. After: the root follows the hips.</figcaption>
+</figure>
+<figure class="tall">
+<img src="../img/root-motion-baker-ui-window.webp" width="430" height="814" alt="Root Motion Baker window with skeleton, axes, options and batch FBX sections" loading="lazy" decoding="async">
+<figcaption>The tool window: skeleton, axes, options and batch FBX.</figcaption>
+</figure>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap two-col">
+<div class="panel">
+<h2>Requirements</h2>
+<ul class="ticks">
+<li>Autodesk Maya 2022 or newer (Python 3). Batch mode uses the FBX plug-in that ships with Maya.</li>
+<li>No other plug-ins.</li>
+<li>Independent tool, not affiliated with Autodesk, Adobe or Mixamo.</li>
+</ul>
+</div>
+<div class="panel">
+<h2>Tested on</h2>
+<ul class="ticks">
+<li>Maya 2022 and Maya 2025 on Windows, in automated tests (168 of 168 checks passed on each version), including a Mixamo-style skeleton without a root, a 240 degree turn, existing roots, a 0.01-scaled Armature group, a rig referenced twice and Z-up scenes.</li>
+<li>FBX batch: test animations exported with the Maya FBX plug-in, processed and re-imported; damaged files were reported as failed with a reason.</li>
+<li>The window was used in an interactive Maya 2022 session. In Maya 2025 the window was only checked off-screen. The Run Batch button has not yet been tried in an interactive Maya session.</li>
+<li>Not tested yet: real downloaded Mixamo or mocap files, macOS / Linux, Maya 2023 / 2024 / 2026 / 2027.</li>
+</ul>
+</div>
+<div class="panel">
+<h2>Limitations</h2>
+<ul class="ticks">
+<li>The hips and root need plain keys in the open scene. Constraints, expressions, animation layers, and keys stored inside a referenced file are refused with a message.</li>
+<li>The pose is kept on whole frames. Between frames it can differ slightly.</li>
+<li>IK handles parented directly under the root keep their position, but with a rotate-plane solver the knee / elbow direction can change (the tool warns you).</li>
+<li>An existing root's animation inside the range is replaced (the tool tells you).</li>
+<li>A non-identity Offset Parent Matrix on the hips or root joint itself is not supported; the bake is undone automatically. Offset Parent Matrix on parent groups is fine.</li>
+<li>Only the yaw (rotation around the up axis) is moved to the root. Tilt and roll stay on the hips.</li>
+<li>Batch mode processes only <code>.fbx</code> files directly inside the input folder, and it replaces the current Maya scene.</li>
+<li>Zero start and in-place mode move the animation on purpose: zero start shifts the whole animation as one piece so the root starts at the origin; in-place removes the travel.</li>
+</ul>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap">
+<div class="buy-box">
+<p><strong>Root Motion Baker for Maya</strong> &middot; US$9<br><span class="muted small">Sold and delivered through Gumroad. Full README and license included in the download.</span></p>
+<a class="btn btn-primary" href="https://tingrig.gumroad.com/l/root-motion-baker" rel="noopener" target="_blank">Buy on Gumroad</a>
+</div>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<p>&copy; <span>Ting</span>. Maya tools are sold through <a href="https://tingrig.gumroad.com" rel="noopener" target="_blank">Gumroad</a>.</p>
+<p>Maya is a trademark of Autodesk, Inc. ngSkinTools is a product of its respective author. Mixamo is a trademark of Adobe. This site and its tools are independent and not affiliated with or endorsed by Autodesk, Adobe or the author of ngSkinTools.</p>
+</div>
+</footer>
+</body>
+</html>
