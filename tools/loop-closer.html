@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loop Closer for Maya - Seamless Animation Loops, Batch FBX</title>
+<meta name="description" content="Find loop points in mocap and Mixamo-style animation in Maya, close the seam, keep the travel, and measure the gap before and after. Batch FBX. US$9.">
+<link rel="canonical" href="https://s09433066.github.io/tools/loop-closer.html">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/style.css">
+<meta name="theme-color" content="#15171c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TingRig">
+<meta property="og:title" content="Loop Closer for Maya - Seamless Animation Loops, Batch FBX">
+<meta property="og:description" content="Find loop points in mocap and Mixamo-style animation in Maya, close the seam, keep the travel, and measure the gap before and after. Batch FBX. US$9.">
+<meta property="og:url" content="https://s09433066.github.io/tools/loop-closer.html">
+<meta property="og:image" content="https://s09433066.github.io/img/loop-closer-cover.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Loop Closer for Maya - Seamless Animation Loops, Batch FBX">
+<meta name="twitter:description" content="Find loop points in mocap and Mixamo-style animation in Maya, close the seam, keep the travel, and measure the gap before and after. Batch FBX. US$9.">
+<meta name="twitter:image" content="https://s09433066.github.io/img/loop-closer-cover.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Loop Closer for Maya",
+  "description": "Find the best loop points in a mocap or Mixamo-style animation, close the seam without copying poses by hand, and see the gap measured before and after. Works on the open scene or on a whole folder of FBX files.",
+  "url": "https://s09433066.github.io/tools/loop-closer.html",
+  "image": "https://s09433066.github.io/img/loop-closer-cover.jpg",
+  "applicationCategory": "DesignApplication",
+  "operatingSystem": "Windows",
+  "softwareRequirements": "Autodesk Maya 2022 or newer (Python 3). Batch mode uses the FBX plug-in that ships with Maya.",
+  "author": {
+    "@type": "Person",
+    "name": "Ting",
+    "jobTitle": "Maya Rigger",
+    "url": "https://s09433066.github.io/",
+    "sameAs": [
+      "https://tingrig.gumroad.com"
+    ]
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://tingrig.gumroad.com/l/loop-closer",
+    "availability": "https://schema.org/InStock",
+    "price": "9",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://s09433066.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Loop Closer for Maya",
+      "item": "https://s09433066.github.io/tools/loop-closer.html"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="../index.html">Ting<span>Rig</span></a>
+<nav aria-label="Main">
+<ul class="nav">
+<li><a href="../index.html">Home</a></li>
+<li><a href="../index.html#tools" aria-current="page">Tools</a></li>
+<li><a href="../services.html">Skin weight service</a></li>
+<li><a href="https://tingrig.gumroad.com" rel="noopener" target="_blank">Gumroad store</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main">
+<section class="hero">
+<div class="wrap">
+<p class="breadcrumb"><a href="../index.html">Home</a> / <a href="../index.html#tools">Tools</a> / Loop Closer for Maya</p>
+<div class="tool-hero">
+<div>
+<h1>Loop Closer for Maya</h1>
+<p class="lead">Find the best loop points in a mocap or Mixamo-style animation, close the seam without copying poses by hand, and see the gap measured before and after. Works on the open scene or on a whole folder of FBX files.</p>
+<p class="price">US$9</p>
+<div class="btns"><a class="btn btn-primary" href="https://tingrig.gumroad.com/l/loop-closer" rel="noopener" target="_blank">Buy on Gumroad</a></div>
+</div>
+<img src="../img/loop-closer-cover.webp" width="1280" height="720" alt="Loop Closer cover: a looping curve that jumps at every restart, and the same curve closed">
+</div>
+</div>
+</section>
+<section>
+<div class="wrap two-col">
+<div class="panel">
+<h2>The problem</h2>
+<p>A walk cut out of a motion capture take almost never loops. The last pose is a few degrees and a few units away from the first one, so the character pops every time the clip restarts. Fixing it in Maya means scrubbing for two similar frames, copying the first pose to the end, and smoothing every curve near the seam, while taking care not to destroy the forward motion and the turning of the walk.</p>
+</div>
+<div class="panel">
+<h2>The solution</h2>
+<p>Press <strong>Find Loop</strong> and the tool lists the best start / end frames. Click one to look at it, then press <strong>Close Loop</strong>. The tool adds a small correction that grows smoothly over the last frames until the end pose meets the start pose. The distance and turn per cycle are kept.</p>
+<p>Then it reads the scene again and reports the gap at the seam, before and after. If the gap is still above your tolerance, everything is restored and you get an error instead of a broken scene.</p>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap">
+<h2>Features</h2>
+<ul class="ticks">
+<li>Find Loop compares joint rotations, hips height and tilt, and speeds over the whole take. Ground position and heading are ignored, so walks, runs and turns can be compared.</li>
+<li>Close Loop in three modes: end only, both ends, or spread over the whole range. In the first two, key values outside the blend frames are not changed.</li>
+<li>Travel aware: keeps the ground motion and the turn of each cycle while closing height, pitch and roll; or closes everything for in-place animations.</li>
+<li>Works with the travel on a root joint or on the hips (Mixamo-style skeletons without a root).</li>
+<li>Works on quaternions, so there are no flips from Euler angles at the seam. Any rotate order and joint orient, Y-up and Z-up.</li>
+<li>Before / after report measured in the scene: largest and mean joint gap, position, hips height, speed.</li>
+<li>Last frame as a duplicate of the first, or dropped. Optional trim and rebase to frame 0 or 1.</li>
+<li>Batch FBX: folder in, folder out, originals never overwritten. Failed files are listed with a reason, and a JSON report is saved next to the results.</li>
+<li>One undo step. Several characters, or the same rig referenced twice: only the selected one changes.</li>
+<li>Simple window plus a script API (<code>find_loops</code>, <code>analyze_loop</code>, <code>close_loop</code>, <code>batch_process</code>). Plain Python source.</li>
+</ul>
+</div>
+</section>
+<section>
+<div class="wrap">
+<h2>Screenshots</h2>
+<div class="shots">
+<figure>
+<img src="../img/loop-closer-before-after.webp" width="1280" height="720" alt="Curves around the restart of a walk cycle: a jump of 5.87 degrees before and no gap after Close Loop" loading="lazy" decoding="async">
+<figcaption>The seam of a scripted test walk, before and after. Largest joint gap: 8.82 degrees before, 0.0000 after.</figcaption>
+</figure>
+<figure class="tall">
+<img src="../img/loop-closer-ui-window.webp" width="520" height="880" alt="Loop Closer window with skeleton, Find Loop list, Close Loop options and batch FBX sections" loading="lazy" decoding="async">
+<figcaption>The tool window: skeleton, Find Loop, Close Loop and batch FBX.</figcaption>
+</figure>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap two-col">
+<div class="panel">
+<h2>Requirements</h2>
+<ul class="ticks">
+<li>Autodesk Maya 2022 or newer (Python 3). Batch mode uses the FBX plug-in that ships with Maya.</li>
+<li>No other plug-ins or Python packages. Root Motion Baker is not needed.</li>
+<li>Independent tool, not affiliated with Autodesk, Adobe or Mixamo.</li>
+</ul>
+</div>
+<div class="panel">
+<h2>Tested on</h2>
+<ul class="ticks">
+<li>Maya 2022 and Maya 2025 on Windows, in automated tests without the Maya window (1071 of 1071 checks passed on each version). All test animations were made by script, with gaps up to 112 degrees and turns of up to 240 degrees per cycle.</li>
+<li>Find Loop with a known answer: the first result had the right length within 1 frame in all 20 cases.</li>
+<li>FBX batch: test animations exported with the Maya FBX plug-in, processed and re-imported; damaged files were reported as failed with a reason.</li>
+<li>The window was tested off-screen with simulated clicks.</li>
+<li>Not tested yet: the window in an interactive Maya session, real downloaded Mixamo or mocap files, import into a game engine, macOS / Linux, Maya 2023 / 2024 / 2026 / 2027.</li>
+</ul>
+</div>
+<div class="panel">
+<h2>Limitations</h2>
+<ul class="ticks">
+<li>The skeleton needs plain keys in the open scene. Constraints, expressions, animation layers, driven keys, IK handles and keys stored inside a referenced file are refused with a message. Bake first.</li>
+<li>Feet are not locked to the ground, so planted feet slide during the blend, and with a large gap this is clearly visible. Look for a range with a smaller gap first, and use Both ends.</li>
+<li>The pose is closed, not the speed. A change of pace at the seam can still be visible; the report shows the speed difference.</li>
+<li>Moving channels are baked to one key per whole frame inside the range.</li>
+<li>Only joint translate, rotate and scale are closed. Blend shapes, cameras, props and custom attributes are not.</li>
+<li>Batch mode uses one take and one character per file.</li>
+<li>Find Loop measures similarity. Always look at the result before you use it.</li>
+</ul>
+<p class="muted small">The Gumroad page and the README list every limitation with measured numbers.</p>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap">
+<div class="buy-box">
+<p><strong>Loop Closer for Maya</strong> &middot; US$9<br><span class="muted small">Sold and delivered through Gumroad. Full README and license included in the download.</span></p>
+<a class="btn btn-primary" href="https://tingrig.gumroad.com/l/loop-closer" rel="noopener" target="_blank">Buy on Gumroad</a>
+</div>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<p>&copy; <span>Ting</span>. Maya tools are sold through <a href="https://tingrig.gumroad.com" rel="noopener" target="_blank">Gumroad</a>.</p>
+<p>Maya is a trademark of Autodesk, Inc. ngSkinTools is a product of its respective author. Mixamo is a trademark of Adobe. This site and its tools are independent and not affiliated with or endorsed by Autodesk, Adobe or the author of ngSkinTools.</p>
+</div>
+</footer>
+</body>
+</html>
