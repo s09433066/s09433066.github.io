@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lost Anim Rescue for Maya - Reconnect Animation After a Rig Update</title>
+<meta name="description" content="Referenced character lost its animation in Maya after a rig update? Find the curves that are still in the scene and connect them to the right controls. US$3.">
+<link rel="canonical" href="https://s09433066.github.io/tools/lost-anim-rescue.html">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/style.css">
+<meta name="theme-color" content="#15171c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TingRig">
+<meta property="og:title" content="Lost Anim Rescue for Maya - Reconnect Animation After a Rig Update">
+<meta property="og:description" content="Referenced character lost its animation in Maya after a rig update? Find the curves that are still in the scene and connect them to the right controls. US$3.">
+<meta property="og:url" content="https://s09433066.github.io/tools/lost-anim-rescue.html">
+<meta property="og:image" content="https://s09433066.github.io/img/lost-anim-rescue-cover.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Lost Anim Rescue for Maya - Reconnect Animation After a Rig Update">
+<meta name="twitter:description" content="Referenced character lost its animation in Maya after a rig update? Find the curves that are still in the scene and connect them to the right controls. US$3.">
+<meta name="twitter:image" content="https://s09433066.github.io/img/lost-anim-rescue-cover.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Lost Anim Rescue for Maya",
+  "description": "You open a shot and the referenced character stands in its default pose. If the keys are still in the scene, this tool finds them, connects them to the right controls again, and tells you honestly what it could not bring back.",
+  "url": "https://s09433066.github.io/tools/lost-anim-rescue.html",
+  "image": "https://s09433066.github.io/img/lost-anim-rescue-cover.jpg",
+  "applicationCategory": "DesignApplication",
+  "operatingSystem": "Windows",
+  "softwareRequirements": "Autodesk Maya 2022 or newer (Python 3).",
+  "author": {
+    "@type": "Person",
+    "name": "Ting",
+    "jobTitle": "Maya Rigger",
+    "url": "https://s09433066.github.io/",
+    "sameAs": [
+      "https://tingrig.gumroad.com"
+    ]
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://tingrig.gumroad.com/l/lost-anim-rescue",
+    "availability": "https://schema.org/InStock",
+    "price": "3",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://s09433066.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Lost Anim Rescue for Maya",
+      "item": "https://s09433066.github.io/tools/lost-anim-rescue.html"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="../index.html">Ting<span>Rig</span></a>
+<nav aria-label="Main">
+<ul class="nav">
+<li><a href="../index.html">Home</a></li>
+<li><a href="../index.html#tools" aria-current="page">Tools</a></li>
+<li><a href="../services.html">Skin weight service</a></li>
+<li><a href="https://tingrig.gumroad.com" rel="noopener" target="_blank">Gumroad store</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main">
+<section class="hero">
+<div class="wrap">
+<p class="breadcrumb"><a href="../index.html">Home</a> / <a href="../index.html#tools">Tools</a> / Lost Anim Rescue for Maya</p>
+<div class="tool-hero">
+<div>
+<h1>Lost Anim Rescue for Maya</h1>
+<p class="lead">You open a shot and the referenced character stands in its default pose. If the keys are still in the scene, this tool finds them, connects them to the right controls again, and tells you honestly what it could not bring back.</p>
+<p class="price">US$3</p>
+<div class="btns"><a class="btn btn-primary" href="https://tingrig.gumroad.com/l/lost-anim-rescue" rel="noopener" target="_blank">Buy on Gumroad</a></div>
+</div>
+<img src="../img/lost-anim-rescue-cover.webp" width="1280" height="720" alt="Lost Anim Rescue cover: animation curves that are not connected to any control, and the same curves back on their controls">
+</div>
+</div>
+</section>
+<section>
+<div class="wrap two-col">
+<div class="panel">
+<h2>The problem</h2>
+<p>The rig got an update: a control has another name, a group was added, a namespace changed. The next time the shot is opened, the character does not move any more. In many cases the animation curves are still in the scene, but nothing connects them to the character. By hand this means reading long lists of failed edits in the Reference Editor and connecting curve after curve in the Node Editor.</p>
+</div>
+<div class="panel">
+<h2>The solution</h2>
+<p>Press <strong>Scan</strong>. The tool reads the reference edits that Maya could not apply, finds the curves that belong to them, and suggests the control for each of them, with a note how sure it is.</p>
+<p>Look through the list, press <strong>Rescue</strong>. Every rescued curve is compared with its new channel at every key. One Undo takes everything back, and your scene is never saved by the tool.</p>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap">
+<h2>Features</h2>
+<ul class="ticks">
+<li>Finds lost animation curves, animation layers, parent / point / orient constraints made in the shot, driven keys, values that were set in the shot, and attributes that were added in the shot.</li>
+<li>Handles controls and attributes that are written in another way (<code>arm_L_ctrl</code> and <code>L_arm_ctrl</code>, <code>_ctrl</code> and <code>_con</code>), changed groups, and wrong, missing or additional namespaces of the character.</li>
+<li>Four levels of confidence: Exact, Likely, Guess and Manual. If something speaks against a match, it is not ticked: you get the reason, and you decide.</li>
+<li>Two characters with the same rig stay separate.</li>
+<li>Animation that is already on a control is not touched. You can replace it row by row if you want to.</li>
+<li>Your own choices: use the selected control, search and replace in the names, or save the matches and load them in the next shot with the same rig.</li>
+<li>A report that says how many channels came back and why each of the others did not.</li>
+<li>Batch: rescues a folder of shots in a background Maya and saves the results in another folder. The original files are not changed.</li>
+<li>Script API (<code>scan_scene</code>, <code>rescue</code>, <code>rescue_file</code>, <code>rescue_folder</code>). Plain Python source.</li>
+</ul>
+</div>
+</section>
+<section>
+<div class="wrap">
+<h2>Screenshots</h2>
+<div class="shots">
+<figure>
+<img src="../img/lost-anim-rescue-scan.webp" width="1120" height="700" alt="List of lost curves after a scan, with the suggested control, the confidence and the reason for every row" loading="lazy" decoding="async">
+<figcaption>After Scan: what was lost, where it belongs now, and how sure the tool is.</figcaption>
+</figure>
+<figure>
+<img src="../img/lost-anim-rescue-rescued.webp" width="1120" height="700" alt="The same list after the rescue, with the rescued rows and the rows that are left" loading="lazy" decoding="async">
+<figcaption>After Rescue: what came back, and what did not.</figcaption>
+</figure>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap two-col">
+<div class="panel">
+<h2>Requirements</h2>
+<ul class="ticks">
+<li>Autodesk Maya 2022 or newer (Python 3).</li>
+<li>No other plug-ins or Python packages.</li>
+<li>The character is a file reference in the shot, and the lost keys are still in the scene. The Gumroad page has a small check that you can run before you buy.</li>
+<li>Do not remove the reference from the shot. In our tests Maya deleted the lost curves together with it.</li>
+<li>Independent tool, not affiliated with Autodesk.</li>
+</ul>
+</div>
+<div class="panel">
+<h2>Tested on</h2>
+<ul class="ticks">
+<li>Maya 2022 and Maya 2025 on Windows, in automated tests (894 checks in each version) with test rigs made by script. In every test the loss was caused by Maya itself, and the result was compared with samples taken before the loss.</li>
+<li>300 controls with 3000 curves and 30,000 keys: 1 to 3 seconds for the scan, 6 to 12 seconds for the rescue (measured on one computer).</li>
+<li>Not tested yet: the window inside an interactive Maya session, real production scenes and rigs, rigs from auto-riggers (mGear, Advanced Skeleton and others), character sets with lost animation, Time Editor and Trax clips, macOS / Linux, Maya 2023 / 2024 / 2026 / 2027.</li>
+</ul>
+</div>
+<div class="panel">
+<h2>Limitations</h2>
+<ul class="ticks">
+<li>Keys that are not in the scene any more can not be found.</li>
+<li>A control with a completely new name is listed as "No match". You choose its target yourself.</li>
+<li>Likely rows can be ticked and wrong; look at them before you press Rescue. The shot does not contain the old rig, only the names of the controls that have edits.</li>
+<li>An Exact row can be wrong too, in one case: the old rig had two controls with the same name, one of them is gone or renamed, and the namespace in the shot is wrong or missing. Look at the animation after the rescue, also after a batch.</li>
+<li>If the new rig has another rest pose, rotate order or space, the same values can give another pose.</li>
+<li>Batch: script nodes in the shots are not run, but expressions are evaluated, as when you open the file. Only use files that you would also open.</li>
+</ul>
+<p class="muted small">The Gumroad page and the README list every limitation.</p>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap">
+<div class="buy-box">
+<p><strong>Lost Anim Rescue for Maya</strong> &middot; US$3<br><span class="muted small">Sold and delivered through Gumroad. Full README and license included in the download.</span></p>
+<a class="btn btn-primary" href="https://tingrig.gumroad.com/l/lost-anim-rescue" rel="noopener" target="_blank">Buy on Gumroad</a>
+</div>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<p>&copy; <span>Ting</span>. Maya tools are sold through <a href="https://tingrig.gumroad.com" rel="noopener" target="_blank">Gumroad</a>.</p>
+<p>Maya is a trademark of Autodesk, Inc. ngSkinTools is a product of its respective author. Mixamo is a trademark of Adobe. This site and its tools are independent and not affiliated with or endorsed by Autodesk, Adobe or the author of ngSkinTools.</p>
+</div>
+</footer>
+</body>
+</html>
