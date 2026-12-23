@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Selective Import &amp; Reference for Maya - Choose What Comes In</title>
+<meta name="description" content="Choose what to reference or import from a Maya file: models, rig, animation, materials, textures, lights, cameras or single objects. Update reminder. US$3.">
+<link rel="canonical" href="https://s09433066.github.io/tools/selective-import.html">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/style.css">
+<meta name="theme-color" content="#15171c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TingRig">
+<meta property="og:title" content="Selective Import &amp; Reference for Maya - Choose What Comes In">
+<meta property="og:description" content="Choose what to reference or import from a Maya file: models, rig, animation, materials, textures, lights, cameras or single objects. Update reminder. US$3.">
+<meta property="og:url" content="https://s09433066.github.io/tools/selective-import.html">
+<meta property="og:image" content="https://s09433066.github.io/img/selective-import-cover.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Selective Import &amp; Reference for Maya - Choose What Comes In">
+<meta name="twitter:description" content="Choose what to reference or import from a Maya file: models, rig, animation, materials, textures, lights, cameras or single objects. Update reminder. US$3.">
+<meta name="twitter:image" content="https://s09433066.github.io/img/selective-import-cover.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Selective Import & Reference for Maya",
+  "description": "Choose what comes into your scene before you reference or import a Maya file: models, rig, animation, materials, textures, lights, cameras, down to single objects. What you leave out never enters the scene, and your choice is remembered when the source file changes.",
+  "url": "https://s09433066.github.io/tools/selective-import.html",
+  "image": "https://s09433066.github.io/img/selective-import-cover.jpg",
+  "applicationCategory": "DesignApplication",
+  "operatingSystem": "Windows",
+  "softwareRequirements": "Autodesk Maya 2022 or newer (Python 3).",
+  "author": {
+    "@type": "Person",
+    "name": "Ting",
+    "jobTitle": "Maya Rigger",
+    "url": "https://s09433066.github.io/",
+    "sameAs": [
+      "https://tingrig.gumroad.com"
+    ]
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://tingrig.gumroad.com/l/selective-import",
+    "availability": "https://schema.org/InStock",
+    "price": "3",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://s09433066.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Selective Import & Reference for Maya",
+      "item": "https://s09433066.github.io/tools/selective-import.html"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="../index.html">Ting<span>Rig</span></a>
+<nav aria-label="Main">
+<ul class="nav">
+<li><a href="../index.html">Home</a></li>
+<li><a href="../index.html#tools" aria-current="page">Tools</a></li>
+<li><a href="../services.html">Skin weight service</a></li>
+<li><a href="https://tingrig.gumroad.com" rel="noopener" target="_blank">Gumroad store</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main">
+<section class="hero">
+<div class="wrap">
+<p class="breadcrumb"><a href="../index.html">Home</a> / <a href="../index.html#tools">Tools</a> / Selective Import &amp; Reference for Maya</p>
+<div class="tool-hero">
+<div>
+<h1>Selective Import &amp; Reference for Maya</h1>
+<p class="lead">Choose what comes into your scene before you reference or import a Maya file: models, rig, animation, materials, textures, lights, cameras, down to single objects. What you leave out never enters the scene, and your choice is remembered when the source file changes.</p>
+<p class="price">US$3</p>
+<div class="btns"><a class="btn btn-primary" href="https://tingrig.gumroad.com/l/selective-import" rel="noopener" target="_blank">Buy on Gumroad</a></div>
+</div>
+<img src="../img/selective-import-cover.webp" width="1280" height="720" alt="Selective Import and Reference cover: a file with ticked and unticked categories, and a scene that only holds the ticked ones">
+</div>
+</div>
+</section>
+<section>
+<div class="wrap two-col">
+<div class="panel">
+<h2>The problem</h2>
+<p>You reference a character and get somebody's lights, three cameras, display layers and a script node with it. Maya will not let you delete nodes that belong to a reference, so they stay. The usual way out is to open the source, delete by hand, save a second "clean" file, and do it all again after every change of the source.</p>
+</div>
+<div class="panel">
+<h2>The solution</h2>
+<p>Pick a <code>.ma</code> or <code>.mb</code> file and press <strong>Scan</strong>. A second Maya without a window reads the file in the background and lists what is inside. Tick categories, tick objects, press <strong>Reference</strong> or <strong>Import</strong>.</p>
+<p>The tool builds a filtered copy, opens it again, compares it with the source, and only brings it in when the check passes. The source file is only read, never written.</p>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap">
+<h2>Features</h2>
+<ul class="ticks">
+<li>Works for Reference and Import, with 11 categories and node counts.</li>
+<li>Object tree like the Outliner: tick or untick single objects and groups. The status of every object is shown.</li>
+<li>Required parts are added and marked. Tick one skinned mesh and its skeleton comes with it, shown as "Required by ...". Nothing is added silently.</li>
+<li>Clean results: textures off gives neutral gray materials, materials off gives the default material, rig off freezes the shape and removes the history.</li>
+<li>Reminder when the source changes, also when a file it references changes. Nothing is updated on its own. Press <strong>Update</strong> and the same choice is applied to the new version; edits in your scene are kept.</li>
+<li>Change Selection and Use Full Source on an existing reference, with edits kept.</li>
+<li>Checked before it comes in: excluded categories, missing or extra nodes, vertex counts, and world positions. If the check fails, nothing is brought in.</li>
+<li>The tool does not run the script nodes of the source. Expressions are part of the rig and can run, also in the background.</li>
+<li>Files that were not saved completely are refused unless you decide to go on.</li>
+<li>Presets for the categories, and a script API (<code>scan_file</code>, <code>reference_file</code>, <code>import_file</code>, <code>list_references</code>, <code>update_reference</code>). Plain Python source.</li>
+</ul>
+</div>
+</section>
+<section>
+<div class="wrap">
+<h2>Screenshots</h2>
+<div class="shots">
+<figure>
+<img src="../img/selective-import-add-file.webp" width="920" height="800" alt="Add File tab: categories with node counts on the left, object tree with a status for every object on the right" loading="lazy" decoding="async">
+<figcaption>Tick what you need. The joints that a ticked mesh needs are added and marked in orange.</figcaption>
+</figure>
+<figure>
+<img src="../img/selective-import-references.webp" width="920" height="800" alt="References tab: a list of references with the states Source is newer, Up to date and Source missing" loading="lazy" decoding="async">
+<figcaption>When the source changes you get a reminder. Nothing changes until you press Update.</figcaption>
+</figure>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap two-col">
+<div class="panel">
+<h2>Requirements</h2>
+<ul class="ticks">
+<li>Autodesk Maya 2022 or newer (Python 3).</li>
+<li>No other plug-ins or Python packages.</li>
+<li><code>.ma</code> and <code>.mb</code> files. FBX, OBJ and Alembic are not supported in this version.</li>
+<li>Independent tool, not affiliated with Autodesk.</li>
+</ul>
+</div>
+<div class="panel">
+<h2>Tested on</h2>
+<ul class="ticks">
+<li>Maya 2022 and Maya 2025 on Windows, in automated tests (918 of 918 checks passed on each version), with scenes made by script. Every category was switched off on its own and the result counted and measured again.</li>
+<li>Folders with spaces and Chinese characters, references inside references, damaged, cut-off, locked and empty files, a missing plug-in, updates that fail on purpose.</li>
+<li>Arnold: only one area light, one sky dome light, one standard surface material and one image node.</li>
+<li>Speed on one computer: a small file was scanned in about 5 to 11 seconds, a generated 66 MB scene with 2021 meshes in about 8 to 16 seconds.</li>
+<li>Not tested yet: the window inside an interactive Maya session, real production files, other renderers and third-party plug-ins, simulations, macOS / Linux, Maya 2023 / 2024 / 2026 / 2027.</li>
+</ul>
+</div>
+<div class="panel">
+<h2>Limitations</h2>
+<ul class="ticks">
+<li>Every scan, reference, import or update starts a second Maya in the background, which takes several seconds even for a small file.</li>
+<li>Filtered copies are stored next to the source in a folder named <code>_selective_refs</code>. Old copies are not deleted automatically; the README explains how to clean up.</li>
+<li>Referencing, importing and updating empties Maya's undo history, as Maya's own Reference and Import do.</li>
+<li>A scan is not a safety check: expressions, and commands written into a <code>.ma</code> file, can run when the background Maya opens it. Do not use it on files from people you do not trust.</li>
+<li>References inside the source file are flattened (namespaces are kept). Render Setup layers are listed but not brought in.</li>
+<li>Maya 2022 with Rig switched off: selection sets that hold points or faces of a deformed model with materials per face can lose members, as in plain Maya 2022.</li>
+<li>The check covers nodes and positions. It does not compare renders or the members of sets.</li>
+</ul>
+<p class="muted small">The Gumroad page and the README list every limitation.</p>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap">
+<div class="buy-box">
+<p><strong>Selective Import &amp; Reference for Maya</strong> &middot; US$3<br><span class="muted small">Sold and delivered through Gumroad. Full README and license included in the download.</span></p>
+<a class="btn btn-primary" href="https://tingrig.gumroad.com/l/selective-import" rel="noopener" target="_blank">Buy on Gumroad</a>
+</div>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<p>&copy; <span>Ting</span>. Maya tools are sold through <a href="https://tingrig.gumroad.com" rel="noopener" target="_blank">Gumroad</a>.</p>
+<p>Maya and Arnold are trademarks of Autodesk, Inc. ngSkinTools is a product of its respective author. Mixamo is a trademark of Adobe. This site and its tools are independent and not affiliated with or endorsed by Autodesk, Adobe or the author of ngSkinTools.</p>
+</div>
+</footer>
+</body>
+</html>
