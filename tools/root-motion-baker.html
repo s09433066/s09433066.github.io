@@ -120,13 +120,13 @@
 <ul class="ticks">
 <li>Root motion from the hips: ground translation always, yaw rotation optional, vertical motion optional.</li>
 <li>Turns are handled: the yaw is unrolled, so a 240 degree turn stays a 240 degree turn instead of flipping at 180.</li>
-<li>Creates a root joint when the skeleton has none (Mixamo-style files) and re-parents the hips under it, in the character's namespace.</li>
+<li>Creates a root joint when the skeleton has none (Mixamo-style files) and re-parents the hips under it, in the character's namespace. Skeletons from Blender, whose joints have no joint orient, are handled too (tested with FBX files from Blender 3.6).</li>
 <li>Existing roots are used as they are, including extra root children such as IK helper joints.</li>
 <li>Auto detection of the hips (<code>Hips</code>, <code>mixamorig:Hips</code>, <code>pelvis</code>, <code>Bip001_Pelvis</code>, ...), with namespaces.</li>
-<li>Y-up and Z-up scenes, with selectable world forward axis and hips forward axis.</li>
+<li>Y-up and Z-up scenes, with selectable world forward axis and hips forward axis. The hips forward axis is found automatically, and you get a warning when the tool is not sure.</li>
 <li>Zero start and in-place modes.</li>
 <li>Verification after every bake: world matrix of every joint vs. the original, on every frame.</li>
-<li>Batch FBX: folder in, folder out, originals never overwritten. Failed files are listed with a reason, and a JSON report is saved next to the results.</li>
+<li>Batch FBX: folder in, folder out, originals never overwritten. Each file keeps its up axis (Y or Z). Failed files are listed with a reason, and a JSON report is saved next to the results.</li>
 <li>One undo step. Simple window plus a script API (<code>bake_root_motion</code>, <code>batch_process</code>). Plain Python source.</li>
 </ul>
 </div>
@@ -159,10 +159,11 @@
 <div class="panel">
 <h2>Tested on</h2>
 <ul class="ticks">
-<li>Maya 2022 and Maya 2025 on Windows, in automated tests (168 of 168 checks passed on each version), including a Mixamo-style skeleton without a root, a 240 degree turn, existing roots, a 0.01-scaled Armature group, a rig referenced twice and Z-up scenes.</li>
+<li>Maya 2022 and Maya 2025 on Windows, in automated tests (version 1.0.1: 972 of 972 checks passed on each version), including a Mixamo-style skeleton without a root, a 240 degree turn, existing roots, a 0.01-scaled Armature group, a rig referenced twice and Z-up scenes.</li>
 <li>FBX batch: test animations exported with the Maya FBX plug-in, processed and re-imported; damaged files were reported as failed with a reason.</li>
-<li>The window was used in an interactive Maya 2022 session. In Maya 2025 the window was only checked off-screen. The Run Batch button has not yet been tried in an interactive Maya session.</li>
-<li>Not tested yet: real downloaded Mixamo or mocap files, macOS / Linux, Maya 2023 / 2024 / 2026 / 2027.</li>
+<li>Root direction: 29 FBX files written by Blender 3.6 (walks, turns, crawling, a forward roll, Y-up and Z-up) and script-made skeletons.</li>
+<li>The window was used in an interactive Maya 2022 session with version 1.0.0; since then only the text of the batch report changed. In Maya 2025 the window was only checked off-screen. The Run Batch button has not yet been tried in an interactive Maya session.</li>
+<li>Not tested yet: real downloaded Mixamo or mocap files, Blender versions other than 3.6, macOS / Linux, Maya 2023 / 2024 / 2026 / 2027.</li>
 </ul>
 </div>
 <div class="panel">
@@ -172,12 +173,28 @@
 <li>The pose is kept on whole frames. Between frames it can differ slightly.</li>
 <li>IK handles parented directly under the root keep their position, but with a rotate-plane solver the knee / elbow direction can change (the tool warns you).</li>
 <li>An existing root's animation inside the range is replaced (the tool tells you).</li>
-<li>A non-identity Offset Parent Matrix on the hips or root joint itself is not supported; the bake is undone automatically. Offset Parent Matrix on parent groups is fine.</li>
+<li>An Offset Parent Matrix on the hips, the root or another direct child of the root is refused with a message; reset it first. Offset Parent Matrix on parent groups is fine.</li>
+<li>With skeletons from Blender the hips forward axis is found from the left and right leg joints, by name. If the names give no answer, the tool guesses and warns you; the pose stays correct, but the root can be off by a fixed angle. Swapped left / right names cannot be detected.</li>
+<li>If the hips bone is rolled or leans to the side, the root can be off by about the same angle, without a warning up to about 36 degrees.</li>
+<li>If an FBX file has several takes, batch mode uses only the last one and warns you.</li>
 <li>Only the yaw (rotation around the up axis) is moved to the root. Tilt and roll stay on the hips.</li>
 <li>Batch mode processes only <code>.fbx</code> files directly inside the input folder, and it replaces the current Maya scene.</li>
 <li>Zero start and in-place mode move the animation on purpose: zero start shifts the whole animation as one piece so the root starts at the origin; in-place removes the travel.</li>
 </ul>
 </div>
+</div>
+</section>
+<section>
+<div class="wrap">
+<h2>What is new in 1.0.1</h2>
+<ul class="ticks">
+<li>Fixed: after a batch run, File &gt; Import, Open and Reference in the same Maya session brought FBX files in without animation. After updating, restart Maya once.</li>
+<li>Fixed: batch mode turned Z-up files into Y-up files without telling you.</li>
+<li>Fixed: with skeletons from Blender the root could swing from side to side or point to the wrong side, without a warning.</li>
+<li>Fixed: sudden turns of the root in clips such as crawling or rolling.</li>
+<li>If you used 1.0.0: roots made from Z-up files and from Blender skeletons can have another direction than before. Bake all animations of the same character again.</li>
+</ul>
+<p class="muted small">The Gumroad page and the README list every change and limitation.</p>
 </div>
 </section>
 <section>
