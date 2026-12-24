@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rig Update Checker for Maya - Compare Two Rig Versions</title>
+<meta name="description" content="Compare the old and the new version of a Maya rig before you publish it: see what breaks existing animation and test your real shots in the background. US$3.">
+<link rel="canonical" href="https://s09433066.github.io/tools/rig-update-checker.html">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/style.css">
+<meta name="theme-color" content="#15171c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TingRig">
+<meta property="og:title" content="Rig Update Checker for Maya - Compare Two Rig Versions">
+<meta property="og:description" content="Compare the old and the new version of a Maya rig before you publish it: see what breaks existing animation and test your real shots in the background. US$3.">
+<meta property="og:url" content="https://s09433066.github.io/tools/rig-update-checker.html">
+<meta property="og:image" content="https://s09433066.github.io/img/rig-update-checker-cover.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rig Update Checker for Maya - Compare Two Rig Versions">
+<meta name="twitter:description" content="Compare the old and the new version of a Maya rig before you publish it: see what breaks existing animation and test your real shots in the background. US$3.">
+<meta name="twitter:image" content="https://s09433066.github.io/img/rig-update-checker-cover.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Rig Update Checker for Maya",
+  "description": "Compare the rig your animators use now with the new version before you publish it: see which changes break existing animation, and test the new rig on real shots without changing a single file.",
+  "url": "https://s09433066.github.io/tools/rig-update-checker.html",
+  "image": "https://s09433066.github.io/img/rig-update-checker-cover.jpg",
+  "applicationCategory": "DesignApplication",
+  "operatingSystem": "Windows",
+  "softwareRequirements": "Autodesk Maya 2022 or newer (Python 3).",
+  "author": {
+    "@type": "Person",
+    "name": "Ting",
+    "jobTitle": "Maya Rigger",
+    "url": "https://s09433066.github.io/",
+    "sameAs": [
+      "https://tingrig.gumroad.com"
+    ]
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://tingrig.gumroad.com/l/rig-update-checker",
+    "availability": "https://schema.org/InStock",
+    "price": "3",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://s09433066.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Rig Update Checker for Maya",
+      "item": "https://s09433066.github.io/tools/rig-update-checker.html"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="../index.html">Ting<span>Rig</span></a>
+<nav aria-label="Main">
+<ul class="nav">
+<li><a href="../index.html">Home</a></li>
+<li><a href="../index.html#tools" aria-current="page">Tools</a></li>
+<li><a href="../services.html">Skin weight service</a></li>
+<li><a href="https://tingrig.gumroad.com" rel="noopener" target="_blank">Gumroad store</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main">
+<section class="hero">
+<div class="wrap">
+<p class="breadcrumb"><a href="../index.html">Home</a> / <a href="../index.html#tools">Tools</a> / Rig Update Checker for Maya</p>
+<div class="tool-hero">
+<div>
+<h1>Rig Update Checker for Maya</h1>
+<p class="lead">Compare the rig your animators use now with the new version before you publish it: see which changes break existing animation, and test the new rig on real shots without changing a single file.</p>
+<p class="price">US$3</p>
+<div class="btns"><a class="btn btn-primary" href="https://tingrig.gumroad.com/l/rig-update-checker" rel="noopener" target="_blank">Buy on Gumroad</a></div>
+</div>
+<img src="../img/rig-update-checker-cover.webp" width="1280" height="720" alt="Rig Update Checker cover: a list of what a new rig version breaks, and a table of shots with their status">
+</div>
+</div>
+</section>
+<section>
+<div class="wrap two-col">
+<div class="panel">
+<h2>The problem</h2>
+<p>A rig is referenced into many shots. Then a control gets a clearer name, an attribute is locked or removed, a rest position moves a little, a rotate order changes. Maya does not warn you when you publish. The animation breaks quietly, and usually it is an animator who finds out after opening a shot.</p>
+</div>
+<div class="panel">
+<h2>The solution</h2>
+<p>Choose the old rig and the new rig and press <strong>Compare</strong>. You get one list, sorted by what breaks, what needs a look, and what is only information, with a plain sentence about what each change means.</p>
+<p>Then add your animation scenes on the <strong>Shots</strong> tab. The tool swaps the rig in the memory of a background Maya and tells you, scene by scene, which keys and values get lost and how far controls, joints and model vertices move. No file is saved.</p>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap">
+<h2>Features</h2>
+<ul class="ticks">
+<li>Finds missing and renamed controls, with a confidence for every rename, and controls that exchanged their names, for example left and right.</li>
+<li>Attributes: missing, renamed, locked, no longer keyable, driven by a new connection, other enum options, smaller limits, other default.</li>
+<li>Rotate order, rest position, orientation, scale and pivot of the controls, with the distance and the angle.</li>
+<li>Parents and space targets, joints, models (vertex count, vertex order, UV sets, vertex positions) and blend shape targets.</li>
+<li>Deformation test: the same test poses on both rigs, with space, IK / FK and other switches changed. Can be turned off.</li>
+<li>Results of one cause stay together, so one moved group does not fill the list with every control below it.</li>
+<li>Shot check: only reports what the scene really uses. Several shots in one run, with one table.</li>
+<li>HTML report in one file that opens offline, and JSON for your pipeline.</li>
+<li>Runs in the background: the window stays usable, Cancel stops it, and the open scene is not changed.</li>
+<li>Says what it could not check, for example because of a missing plug-in or a missing reference.</li>
+<li>Script API (<code>compare_rigs</code>, <code>check_shot</code>, <code>write_html</code>, <code>write_json</code>) for automatic checks before publishing. Plain Python source.</li>
+</ul>
+</div>
+</section>
+<section>
+<div class="wrap">
+<h2>Screenshots</h2>
+<div class="shots">
+<figure>
+<img src="../img/rig-update-checker-compare.webp" width="1040" height="760" alt="List of the differences between two rig versions, sorted by what breaks, what needs a look and what is only information" loading="lazy" decoding="async">
+<figcaption>Compare: what changed between the two rigs, and what it means for existing animation.</figcaption>
+</figure>
+<figure>
+<img src="../img/rig-update-checker-shots.webp" width="1040" height="760" alt="Table of several shots that were tested with the new rig, with the number of things that break in each of them" loading="lazy" decoding="async">
+<figcaption>Shots: the new rig tested on several scenes, without saving any of them.</figcaption>
+</figure>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap two-col">
+<div class="panel">
+<h2>Requirements</h2>
+<ul class="ticks">
+<li>Autodesk Maya 2022 or newer (Python 3).</li>
+<li>No other plug-ins or Python packages.</li>
+<li>For the shot check, the scenes must use the rig as a file reference.</li>
+<li>Independent tool, not affiliated with Autodesk.</li>
+</ul>
+</div>
+<div class="panel">
+<h2>Tested on</h2>
+<ul class="ticks">
+<li>Maya 2022 and Maya 2025 on Windows, in automated tests with test rigs made by script: renames, left / right exchanges, single changes, nested namespaces and references, damaged and locked files, and new rig versions against an animated scene.</li>
+<li>300 controls, 400 joints and 50,000 vertices: 30 to 65 seconds for everything, 13 to 30 seconds without the deformation test (measured on one computer).</li>
+<li>Not tested yet: the window inside an interactive Maya session, real production rigs and shots, rigs from auto-riggers (mGear, Advanced Skeleton and others), macOS / Linux, Maya 2023 / 2024 / 2026 / 2027.</li>
+</ul>
+</div>
+<div class="panel">
+<h2>Limitations</h2>
+<ul class="ticks">
+<li>It tells you what breaks and where. It does not repair the rig or the animation. If the animation in a shot is already gone, see <a href="lost-anim-rescue.html">Lost Anim Rescue</a>.</li>
+<li>Positions of locators and groups are not compared. A prop attach point that moved is not reported unless a control, joint or model moves with it.</li>
+<li>Constraints, expressions and skin weights are not listed one by one. They show up only if they move something in the rest pose, in a test pose or on a sampled frame.</li>
+<li>Shots are compared on sampled frames (5 by default). What happens between them is not measured.</li>
+<li>A rename is a guess from evidence. Read the confidence and check it.</li>
+<li>Script nodes in the files are not run, but expressions are evaluated, as when you open the file. Only check files that you would also open.</li>
+<li>&quot;No differences found&quot; is not a proof that every shot is fine. Check your shots in the Shots tab as well before you publish a rig.</li>
+</ul>
+<p class="muted small">The Gumroad page and the README have more details.</p>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap">
+<div class="buy-box">
+<p><strong>Rig Update Checker for Maya</strong> &middot; US$3<br><span class="muted small">Sold and delivered through Gumroad. Full README and license included in the download.</span></p>
+<a class="btn btn-primary" href="https://tingrig.gumroad.com/l/rig-update-checker" rel="noopener" target="_blank">Buy on Gumroad</a>
+</div>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<p>&copy; <span>Ting</span>. Maya tools are sold through <a href="https://tingrig.gumroad.com" rel="noopener" target="_blank">Gumroad</a>.</p>
+<p>Maya is a trademark of Autodesk, Inc. ngSkinTools is a product of its respective author. Mixamo is a trademark of Adobe. This site and its tools are independent and not affiliated with or endorsed by Autodesk, Adobe or the author of ngSkinTools.</p>
+</div>
+</footer>
+</body>
+</html>
